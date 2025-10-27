@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<student>
+    <id>12345</id>
+    <firstName>Иван</firstName>
+    <lastName>Петров</lastName>
+    <email>ivan.petrov@example.com</email>
+    <major>Информационные технологии</major>
+    <year>3</year>
+    <gpa>4.2</gpa>
+    <address>
+        <street>Улица Примерная, д. 10</street>
+        <city>Москва</city>
+        <country>Россия</country>
+    </address>
+    <enrolledCourses>
+        <course>
+            <name>Алгоритмы и структуры данных</name>
+            <credits>4</credits>
+        </course>
+        <course>
+            <name>Базы данных</name>
+            <credits>3</credits>
+        </course>
+        <course>
+            <name>Веб-разработка</name>
+            <credits>3</credits>
+        </course>
+    </enrolledCourses>
+</student>
