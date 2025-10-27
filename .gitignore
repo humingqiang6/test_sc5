@@ -1,5 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-random_tests_*.yml
-```
+Nothing needs to be added to .gitignore for this change list. The added file `adder_4bit.v` is a Verilog source file which should be tracked in version control.
