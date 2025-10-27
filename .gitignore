@@ -1,1 +1,4 @@
-Nothing to ignore - the change list contains only a source code file (.erl) which should not be ignored.
+```
+# JSON files
+*.json
+```
