@@ -1,4 +1,39 @@
 ```
 # Compiled and build artifacts
-*.fs
+*.beam
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+*.out
+
+# Dependencies
+ebin/
+deps/
+_build/
+.rebar3/
+erl_crash.dump
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
 ```
