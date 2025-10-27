@@ -1,1 +1,11 @@
-Nothing should be ignored based on the provided file changes, as they are only Python source files (.py) which are legitimate source code files.
+```
+# Temporary files
+*.tmp
+temp_*.txt
+
+# Database files
+*.sql
+
+# Logs
+*.log
+```
