@@ -1,1 +1,45 @@
-Nothing to output - the added file 'WelcomeMessage.jsx' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.swo
+*.swp
+
+# Dependencies
+Pods/
+Carthage/
+DerivedData/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build
+build/
+*.build/
+DerivedData/
+
+# Archives
+*.ipa
+*.app
+*.framework
+*.a
+*.dylib
+*.so
+
+# Xcode specific
+*.xcworkspace
+xcuserdata/
+*.xcodeproj/
+```
