@@ -1,6 +1,5 @@
 ```
-# Temp files and generated content
-*.tmp
-*$(date*
-*.html
+# CI/CD
+.gitlab-ci.yml
+random_tests_*.yml
 ```
