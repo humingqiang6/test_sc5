@@ -1,1 +1,36 @@
-(random_b3ed7d7909ad72c6.pl)
+```
+# Julia-specific ignores
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.lib
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.lib
+*.a
+
+# Dependencies
+.julia/
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
