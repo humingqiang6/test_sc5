@@ -1,5 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-random_tests_*.yml
-```
+Nothing to output - the change list contains only a single source code file (.rb) with no build artifacts, dependencies, or temporary files that need to be ignored.
