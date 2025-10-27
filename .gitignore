@@ -1,5 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-random_tests_*.yml
-```
+Nothing should be ignored based on the provided file changes. The added file `circle_area_1761576516_37.lua` is a source code file that should be tracked in version control.
