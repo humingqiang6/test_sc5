@@ -1,1 +1,12 @@
-Nothing should be ignored based on the provided file changes. The added file 'VJ2KzwqHUt8s5HiR.md' is a markdown document, which is a source/config file and should not be added to .gitignore. Since there are no build artifacts, dependencies, or temp files in the changes, the .gitignore remains empty.
+```
+# Zig compiler distribution
+zig-linux-x86_64-0.13.0/
+
+# Compressed archives
+*.tar.xz
+
+# Zig build artifacts (if any)
+zig-cache/
+zig-out/
+
+```
