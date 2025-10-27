@@ -1,29 +1,23 @@
 ```
 # Compiled and build artifacts
-*.beam
 *.o
 *.obj
+*.exe
+*.dll
 *.so
 *.a
-*.dll
-*.exe
 *.out
 
 # Dependencies
-ebin/
-deps/
-_build/
-.rebar3/
-erl_crash.dump
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py~
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
 *.swp
 *.swo
 
@@ -32,8 +26,23 @@ erl_crash.dump
 .env.local
 *.env.*
 
-# Coverage and testing
-.coverage
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
 ```
