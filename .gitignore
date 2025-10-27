@@ -1,45 +1,66 @@
 ```
 # Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-Pods/
-Carthage/
-DerivedData/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+node_modules/
+dist/
+build/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build
-build/
-*.build/
-DerivedData/
+# System files
+.DS_Store
+Thumbs.db
 
-# Archives
-*.ipa
-*.app
-*.framework
-*.a
-*.dylib
-*.so
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Xcode specific
-*.xcworkspace
-xcuserdata/
-*.xcodeproj/
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 ```
