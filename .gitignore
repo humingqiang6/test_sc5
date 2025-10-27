@@ -1,6 +1,1 @@
-```
-# Temp files and generated content
-*.tmp
-*$(date*
-*.html
-```
+Nothing to output - the added file 'WelcomeMessage.jsx' is a source code file and should not be ignored.
