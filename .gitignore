@@ -1,8 +1,38 @@
 ```
-# Environment and config files
-*.env
-*.env.local
-*.env.*
-# Temporary and generated config files
-*config_*.ini
+# SQL query files (if generated)
+*.sql
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies (if any)
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```
