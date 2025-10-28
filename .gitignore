@@ -1,21 +1,25 @@
 ```
-# Compiled and build artifacts
-*.js
-
-# Dependencies
-node_modules/
-
-# Logs and temp files
+# LaTeX auxiliary files
+*.aux
 *.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.tex.backup
+*.tex~
+*.backup
 ```
