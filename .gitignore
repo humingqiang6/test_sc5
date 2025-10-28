@@ -1,22 +1,3 @@
-```
-# Compiled and build artifacts
-*.pl~
+(date-format.pipe.ts is a source file, no build artifacts, dependencies, or temp files in the changes)
 
-# Logs and temp files
-*.tmp
-*.swp
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Backup files
-*~
-\#*\#
-```
+(empty — output nothing)
