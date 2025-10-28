@@ -1,4 +1,21 @@
 ```
-# Configuration files
-*.ini
+# Compiled and build artifacts
+*.js
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
