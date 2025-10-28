@@ -1,5 +1,59 @@
-(linear_regression_model_2347.py is a source file, so no .gitignore rules needed)
-
-```python
-
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.bin
+*.hex
+*.vcd
+*.fst
+*.ghw
+*.vvp
+# Dependencies
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# Simulation and synthesis tools
+sim/
+synth/
+*.pb
+*.jou
+*.log
+# Xilinx/Vivado specific
+*.xpr
+*.srcs/
+*.runs/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.cache/
+*.gen/
+*.xilinx/
+# Intel/Quartus specific
+*.qpf
+*.qsf
+*.sdc
+*.sof
+*.pof
+*.jdi
+# Lattice specific
+*.lpf
+*.tcl
+# ModelSim/Questa specific
+*.vst
+*.vho
+*.sdo
+# Icarus Verilog
+obj_dir/
+# Temporary files
+*~
+\#*\#
+.DS_Store
+Thumbs.db
 ```
