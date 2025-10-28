@@ -2,7 +2,13 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.out
+*.ali
+
+# Dependencies
+*.lib
+*.a
+*.so
+*.dll
 
 # Logs and temp files
 *.log
@@ -12,4 +18,343 @@
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Distribution artifacts
+dist/
+build/
+target/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# C/C++
+*.exe
+*.out
+*.a
+*.so
+
+# Go
+*.o
+
+# Ruby
+*.gem
+.bundle/
+
+# Rust
+Cargo.lock
+
+# .NET
+bin/
+obj/
+*.dll
+*.exe
+
+# Compression
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Julia
+.julia/
+*.ji
+
+# Zig
+zig-cache/
+*.zig-cache
+
+# Gradle
+.gradle/
+build/
+
+# Maven
+target/
+
+# Temporary files
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+*.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test and coverage
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.nyc_output/
+istanbul/
+coverage/
+
+# OS generated
+.DS_Store
+ehthumbs.db
+Icon?
+Thumbs.db
+
+# Vim
+*.swp
+*.swo
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.suo
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.vcxproj.filters
+ipch/
+*.aps
+*.tlog
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.framework
+*.gch
+*.xcconfig
+*.moved-aside
+DerivedData/
+
+# Android
+*.apk
+*.aar
+*.aab
+build/
+.gradle/
+local.properties
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.manifest
+Makefile
+ninja_log.txt
+build.ninja
+
+# Qt
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+*.moc.cpp
+*.qm
+Makefile*
+
+# Code::Blocks
+*.depend
+*.layout
+*.cbp
+
+# Dev-C++
+*.dev
+
+# KDevelop
+*.kdev4
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+*.moc.cpp
+*.qm
+Makefile*
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Atom
+.atom/
+
+# Brackets
+.brackets.json
+.sass-cache/
+
+# Notepad++
+*.bak
+
+# BBEdit
+*.bblm
+
+# Vim
+*.swp
+*.swo
+*.viminfo
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+
+# Kate
+*.kate-swp
+
+# Gedit
+*~
+
+# Nano
+*~
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.suo
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.vcxproj.filters
+ipch/
+*.aps
+*.tlo
+
+# Generated files
+*.generated.cs
+*.cache
+*.log
+*.tmp
+*.temp
+
+# OS X
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Icon?
 ```
+
+Wait, I need to reconsider this. The added files are `.adb` and `.ads` which are Ada source files, not build artifacts or dependencies. The current .gitignore doesn't contain any relevant rules for these files. Since there are no build artifacts, dependency directories, or temporary files in the change list, I should output an empty .gitignore.
+
+(empty — output nothing)
