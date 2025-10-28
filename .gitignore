@@ -1,6 +1,18 @@
 ```
-# Configuration files
-*.ini
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.gz
+*.tar.gz
+
+# Dependencies
+.gradle/
+build/
+dist/
 
 # Environment
 .env
@@ -10,37 +22,14 @@
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Dependencies
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-venv/
-.venv/
-.env/
-.env.local
-*.env.*
-
-# Build artifacts
-dist/
-build/
-target/
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-*.class
-*.jar
-
-# System files
+# OS
 .DS_Store
 Thumbs.db
 ```
