@@ -1,5 +1,4 @@
 ```
-*.tmp
-tmp.*.adb
-tmp.*.ads
+# Backup scripts
+backup_*.sh
 ```
