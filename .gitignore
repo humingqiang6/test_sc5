@@ -1,1 +1,23 @@
-Nothing needs to be added to .gitignore for this change list. The added file 'add_function.asm' is an assembly source code file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files to ignore.
+```
+# Compiled files
+*.class
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
