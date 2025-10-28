@@ -1,1 +1,34 @@
-Nothing needs to be added to .gitignore since the changes only include Python source files (.py) which are source code and should not be ignored.
+```julia
+# Compiled and build artifacts
+*.ji
+*.o
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+
+# Dependencies
+.julia/
+deps/
+test/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage and testing
+coverage/
+.juno/
+```
