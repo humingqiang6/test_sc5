@@ -1,15 +1,15 @@
 ```
 # Compiled and build artifacts
-*.class
+*.beam
 *.o
 *.obj
-*.out
+ebin/
+_build/
 
 # Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
+deps/
+_rebar/
+.rebar3/
 
 # Logs and temp files
 *.log
@@ -24,18 +24,4 @@ __pycache__/
 .env
 .env.local
 *.env.*
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-build/
-dist/
-target/
 ```
