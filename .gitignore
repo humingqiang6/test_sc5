@@ -1,39 +1,29 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-*.so
-*.a
-*.dll
-*.exe
-*.out
-
-# Dependencies
-ebin/
-deps/
-_build/
-.rebar3/
-erl_crash.dump
-
-# Logs and temp files
+# LaTeX and TeX files
+*.aux
 *.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage and testing
-.coverage
-coverage/
-htmlcov/
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex
+*.synctex(busy)
+*.pdf
+*.dvi
+*.ps
+*.loa
+*.lof
+*.lot
+*.out
+*.run.xml
+*.bcf
+*.xml
+*.synctex.gz
+*.synctex
+*.synctex(busy)
 ```
