@@ -1,13 +1,3 @@
 ```
-# VBA specific ignores
-*.vba.bak
-*.vba~
-*.tmp
-*~
-```
-
-Wait, let me reconsider. The added files are `.vba` files which are source code files, not build artifacts or temporary files. According to rule #6, if the change list contains only source files (which `.vba` is - VBA source code), then the output should be empty.
-
-```
-
+*.class
 ```
