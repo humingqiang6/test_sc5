@@ -1,16 +1,25 @@
-(redis_script_aaa357b5.py is a source file, not a build artifact, dependency, or temp file)
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+ebin/
 
-#Examples 1:
+# Dependencies
+.rebar3/
+_build/
 
-    Input:
-    ### Added files:
-    [src/main.py, README.md, config.json]
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-    ### Deleted files:
-    [old/unused.py]
-    ### Modified files:
-    [utils.py]
-    ###current .gitignore Content
-    (empty)
-    Expected Output:
-    (empty — output nothing)
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
