@@ -1,17 +1,15 @@
-# Application Configuration File
-
+# Application Configuration
 [app]
 name = "My Application"
 version = "1.0.0"
 debug = true
-environment = "development"
 
 [database]
 host = "localhost"
 port = 5432
-name = "myapp_db"
-username = "db_user"
-password = "secure_password"
+username = "admin"
+password = "secret"
+database_name = "myapp_db"
 
 [server]
 host = "0.0.0.0"
@@ -25,5 +23,4 @@ output = "stdout"
 
 [features]
 enable_cache = true
-enable_metrics = false
 max_connections = 100
