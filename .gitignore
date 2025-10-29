@@ -1,1 +1,7 @@
-Nothing should be ignored based on the provided file changes. The added file `pymongo_insert_script_5283.py` is a source code file that should be tracked in version control.
+```
+# Backup files
+*~
+
+# Makefile backups
+Makefile_*
+```
