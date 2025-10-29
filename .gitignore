@@ -1,5 +1,19 @@
-(linear_regression_model_2347.py is a source file, so no .gitignore rules needed)
-
-```python
-
+```
+# Compiled and build artifacts
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+obj/
+bin/
+out/
+# Dependencies
+packages/
+# Editors
+.vs/
+*.userprefs
+# Logs
+*.log
 ```
