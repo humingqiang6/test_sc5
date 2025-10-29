@@ -1,0 +1,26 @@
+# Конфигурационный файл приложения
+
+[application]
+name = "MyApp"
+version = "1.0.0"
+debug = true
+
+[server]
+host = "localhost"
+port = 8080
+timeout = 30
+
+[database]
+url = "postgresql://localhost/myapp"
+username = "admin"
+password = "secret"
+pool_size = 10
+
+[logging]
+level = "info"
+format = "json"
+output = "stdout"
+
+[features]
+enable_cache = true
+enable_metrics = false
