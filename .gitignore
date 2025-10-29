@@ -1,1 +1,9 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Dart source file (.dart) which should not be ignored.
+```
+# Configuration files
+*.ini
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
