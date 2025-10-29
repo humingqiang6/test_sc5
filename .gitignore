@@ -1,95 +1,19 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.ji
 *.o
 *.obj
-*.class
-*.dll
-*.so
-*.a
-*.exe
 *.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
+julia-*/
+.JuliaLocalRegistry/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# C# specific
-*.dll
-*.exe
-*.pdb
-*.user
-*.suo
-*.userosscache
-*.sln.docstates
-[Bb]in/
-[Oo]bj/
-```
-
-Wait, I need to reconsider this. The only file added is `qk1jisgqdrms_http_function.cs`, which is a C# source file. Since there are no build artifacts, dependency directories, or temporary files in the change list, and the file is just a source code file, I should output nothing.
-
+.julia/
 ```
