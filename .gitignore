@@ -1,4 +1,5 @@
 ```
-# Compiled and build artifacts
-*.cr
+# GraphQL schema files are source code - don't ignore them
+# The added .graphql files appear to be source/schema files, not build artifacts
+# No additional ignores needed for this change list
 ```
