@@ -1,1 +1,43 @@
-Nothing should be ignored since only Python source files (.py) were added and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+*.hie
+*.dump-hi
+*.dyn_hi
+*.dyn_o
+
+# Dependencies
+.cabal-sandbox/
+cabal-dev/
+dist/
+dist-newstyle/
+.stack-work/
+.ghc.environment.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Other common Haskell ignores
+.hpc/
+.tix
+*.prof
+*.vix
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
+```
