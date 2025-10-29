@@ -1,25 +1,7 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-.julia/
-.zig/
-target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Generated from file changes
+# Thrift generated files
+*.thrift.g.py
+*.thrift.py
+gen-*
 ```
