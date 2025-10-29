@@ -1,4 +1,2 @@
-```
-# Compiled and build artifacts
-*.v
-```
+*.tmp
+temp_filename.txt
