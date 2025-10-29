@@ -1,3 +1,8 @@
-(date-format.pipe.ts is a TypeScript source file, which should not be ignored)
+```yaml
+# Kubernetes/OpenShift manifests
+*.yaml
+*.yml
 
-(empty - output nothing)
+# If this is specifically a Kubernetes project, you might want to keep only specific patterns
+# but since we only see nginx-deployment.yaml, we'll ignore general yaml files
+```
