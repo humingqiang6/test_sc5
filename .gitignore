@@ -1,1 +1,17 @@
-Nothing should be ignored based on the provided file changes. The added file 'bh9g2uatni.py' is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+```
