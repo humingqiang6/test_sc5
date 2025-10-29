@@ -1,13 +1,18 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
+*.css
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Swap data files (based on pattern in changes)
-*swap_data_*.txt
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
