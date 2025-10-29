@@ -1,72 +1,37 @@
 ```
-# Build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
+dist/
+build/
+*.min.js
+*.bundle.js
 
 # Dependencies
 node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
 
-# Editors
+# IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Logs
 *.log
 
-# System files
-.DS_Store
-Thumbs.db
-
 # Coverage
-.coverage
 coverage/
 htmlcov/
+*.coverage
 
-# Distribution / packaging
-dist/
-build/
-*.tar.gz
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-target/
-.gradle/
-
-# Docker (if Docker-related files exist)
-*.dockerfile
-docker-compose*.yml
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
 ```
