@@ -1,1 +1,55 @@
-(random_b3ed7d7909ad72c6.pl)
+```
+# Compiled and build artifacts
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and test results
+.coverage
+coverage/
+htmlcov/
+*.coverage.*
+
+# Temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
