@@ -1,1 +1,5 @@
-Nothing needs to be added to .gitignore for this change list. The Makefile is a source file that should be tracked in version control.
+```
+# Kubernetes/Docker artifacts
+*.yaml
+*.yml
+```
