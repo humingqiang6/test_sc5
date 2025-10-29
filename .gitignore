@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added files are markdown files (README_content.md, yi8qh7rc2q.md) which are source/config files and should not be ignored.
+```
+# CI/CD
+.github/workflows/
+```
