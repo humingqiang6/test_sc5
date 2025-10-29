@@ -1,6 +1,1 @@
-```
-# Temp files and generated content
-*.tmp
-*$(date*
-*.html
-```
+Nothing to output - the added file 'RandomController.cs' is a source code file and should not be ignored.
