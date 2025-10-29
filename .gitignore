@@ -1,21 +1,42 @@
-```fsharp
-# F# specific ignores
-*.fsx~
-*.fs~
-*.fsi~
-*.fsproj.user
-*.fsproj.userosx
-*.fsproj.users
-*.fsproj.bak
-*.fsproj~
-*.fsi
-*.fsx
-*.fs
-*.fsproj
-*.fsproj.user
-*.userosx
-*.users
-*.bak
-*.~
+```gitignore
+# Shell script backups
+*.sh.bak
 *~
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# System files
+.DS_Store
+Thumbs.db
 ```
