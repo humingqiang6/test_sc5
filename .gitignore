@@ -1,1 +1,42 @@
-(empty)
+```
+# Output files
+*.txt
+*.log
+
+# Debian packages
+*.deb
+
+# F# artifacts
+*.fsi
+*.fsx~
+*.fsscript~
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+```
