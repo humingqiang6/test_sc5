@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.ex
-```
+Nothing should be ignored based on the provided file changes. The added file `kmbhtmd6jq.hs` is a Haskell source file (`.hs` extension) which is source code and should not be ignored. Since there are no build artifacts, dependencies, or temporary files in the changes, no additional ignore rules are needed.
