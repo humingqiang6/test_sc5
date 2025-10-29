@@ -1,7 +1,8 @@
 ```
-# Compressed files
-*.tar.xz
+# Temporary files
+*.tmp
+*.temp
 
-# Dependency directories
-zig-*/
+# Generated HTML files
+*.html
 ```
