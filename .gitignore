@@ -1,1 +1,23 @@
-Nothing should be ignored based on the provided file changes. The added file `flask_app_12345.py` is a source code file that should be tracked in version control.
+```
+# System files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# PowerShell session files
+*.ps1xml
+```
