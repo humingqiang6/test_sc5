@@ -1,23 +1,19 @@
 ```
-# Environment files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs and temporary files
-*.log
-*.tmp
+# Editors
+.vscode/
+.idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Backup files
-*~
-*.bak
-*.swp
-
-# Compression artifacts
+# Compressed files
 *.zip
 *.gz
 *.tar
