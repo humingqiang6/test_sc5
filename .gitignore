@@ -1,75 +1,53 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
+*.out
 *.o
 *.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
 
 # Dependencies
+.gradle/
+build/
+target/
+dist/
 node_modules/
 venv/
 .venv/
-.env
-.env.local
-.env.*
-target/
-.gradle/
-.mypy_cache/
+__pycache__/
+*.egg-info/
 .pytest_cache/
-dist/
-build/
+.mypy_cache/
 coverage/
 htmlcov/
 .coverage
 
-# Editors and IDEs
-.vscode/
-.idea/
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
-*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
 
 # System files
 .DS_Store
 Thumbs.db
-*.log
-
-# Flutter specific
-.dart_tool/
-.build/
-*.g.dart
-*.freezed.dart
-*.gen.dart
-*.gr.dart
-*.config.dart
-*.mocks.dart
-*.g.part
-*.freezed.part
-*.g.template
-*.freezed.template
-*.gr.template
-*.config.template
-*.mocks.template
-*.g.dart.template
-*.freezed.dart.template
-*.gen.dart.template
-*.gr.dart.template
-*.config.dart.template
-*.mocks.dart.template
-*.g.part.template
-*.freezed.part.template
-*.g.template.template
-*.freezed.template.template
-*.gen.template
-*.gr.template.template
-*.config.template.template
-*.mocks.template.template
 
 # Compressed files
 *.zip
