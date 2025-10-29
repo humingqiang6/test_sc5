@@ -2,12 +2,19 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.out
+*.class
+*.pyc
+__pycache__/
+*.swiftmodule
+*.swiftdoc
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
@@ -18,8 +25,13 @@ __pycache__/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
+
+# Build directories
+build/
+dist/
+target/
+.gradle/
 ```
