@@ -1,1 +1,1 @@
-Nothing to ignore - the change list contains only a source code file (.php) and no build artifacts, dependencies, or temp files.
+Nothing should be ignored since only a single Haskell source file (.hs) was added without any build artifacts, dependencies, or temporary files.
