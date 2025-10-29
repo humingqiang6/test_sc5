@@ -1,18 +1,1 @@
-```
-# Compiled and build artifacts
-*.css
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing to ignore - the added file 'form.html' is a source code file that should be tracked in version control.
