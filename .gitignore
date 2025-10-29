@@ -12,39 +12,64 @@ __pycache__/
 *.out
 
 # Dependencies
-.venv/
-venv/
 node_modules/
-dist/
-build/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 target/
 .gradle/
 .mypy_cache/
 .pytest_cache/
+dist/
+build/
+coverage/
+htmlcov/
+.coverage
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
+# Editors and IDEs
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
 # System files
 .DS_Store
 Thumbs.db
+*.log
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Flutter specific
+.dart_tool/
+.build/
+*.g.dart
+*.freezed.dart
+*.gen.dart
+*.gr.dart
+*.config.dart
+*.mocks.dart
+*.g.part
+*.freezed.part
+*.g.template
+*.freezed.template
+*.gr.template
+*.config.template
+*.mocks.template
+*.g.dart.template
+*.freezed.dart.template
+*.gen.dart.template
+*.gr.dart.template
+*.config.dart.template
+*.mocks.dart.template
+*.g.part.template
+*.freezed.part.template
+*.g.template.template
+*.freezed.template.template
+*.gen.template
+*.gr.template.template
+*.config.template.template
+*.mocks.template.template
 
 # Compressed files
 *.zip
