@@ -1,12 +1,4 @@
 ```
-# Zig compiler distribution
-zig-linux-x86_64-0.13.0/
-
-# Compressed archives
-*.tar.xz
-
-# Zig build artifacts (if any)
-zig-cache/
-zig-out/
-
+# SQL query files (if generated)
+query.sql
 ```
