@@ -1,5 +1,12 @@
 ```
-# JSON API response files
-*.json
-!*.json  # Keep JSON files that are source/config
+# Temporary files
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
 ```
