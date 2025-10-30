@@ -1,0 +1,9 @@
+Grades Map:
+----------
+Mathematics: 85.5
+Physics: 92.0
+Chemistry: 78.5
+Biology: 88.0
+English: 91.5
+History: 87.0
+Computer Science: 95.0
