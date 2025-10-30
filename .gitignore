@@ -1,4 +1,40 @@
 ```
-# CI/CD
-.github/workflows/
+# Compiled and build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+*.ts.map
+dist/
+build/
+out/
+lib/
+
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
