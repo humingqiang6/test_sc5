@@ -1,0 +1,16 @@
+name: crystal_example
+version: 0.1.0
+
+dependencies:
+  # Add your dependencies here
+  # example:
+  # sqlite3:
+  #   github: crystal-lang/sqlite3.cr
+  #   version: "~> 0.13.0"
+
+development_dependencies:
+  # test-implementation: "~> 1.0"
+
+targets:
+  crystal_example:
+    main: src/main.cr
