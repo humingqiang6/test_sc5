@@ -1,4 +1,4 @@
-```
-# Generated files
-*.txt
+```graphql
+# GraphQL schema files should not be ignored as they are source files
+# The added .graphql files are part of the project source
 ```
