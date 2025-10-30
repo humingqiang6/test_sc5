@@ -1,1 +1,4 @@
-Nothing to ignore - the added file `create_user_mutation.graphql` is a source code file that should be tracked in version control.
+```
+# Generated from file changes
+*.graphql
+```
