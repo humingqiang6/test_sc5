@@ -1,38 +1,53 @@
 ```
-# Compiled and build artifacts
-*.pyc
+# Configuration and temporary files
+*.ini
+*.tmp
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies and build artifacts
+node_modules/
 __pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.class
 *.o
 *.obj
 dist/
 build/
-*.js.map
-*.min.js
-*.bundle.js
-
-# Dependencies
-node_modules/
+target/
 .venv/
 venv/
 .env
 .env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
+*.env.*
 coverage/
 htmlcov/
 .coverage
-
-# OS files
+.mypy_cache/
+.pytest_cache/
+.cargo/
+zig-cache/
+zig-out/
+julia-*/
+zig*/
+.gradle/
 .DS_Store
 Thumbs.db
 ```
