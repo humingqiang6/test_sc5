@@ -1,5 +1,7 @@
 ```
 # Temporary files
-*.sh
-tmp.*
+*.tmp
+
+# Docker-related
+*.txt
 ```
