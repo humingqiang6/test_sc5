@@ -1,1 +1,4 @@
-Nothing to ignore - the added file 'rjhqpzx4.kt' is a Kotlin source file which should be tracked in version control.
+```
+# Compiled files
+*.class
+```
