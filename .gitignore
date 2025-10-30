@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.fs
-```
+Nothing should be ignored based on the provided file changes. The added file `tasks_1234.md` is a markdown source file that should be tracked in version control.
