@@ -1,4 +1,33 @@
 ```
-# Database files
-*.sql
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rprofile.swp
+.Rapp.history
+.Rbuildignore
+
+# Compiled/build artifacts
+*.so
+*.o
+*.dll
+*.dylib
+*.a
+
+# Dependencies
+renv/
+packrat/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.Renviron
+.Rprofile
+
+# Editors
+.Rproj.user/
 ```
