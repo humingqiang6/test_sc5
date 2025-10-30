@@ -1,21 +1,4 @@
-```fsharp
-# F# specific ignores
-*.fsx~
-*.fs~
-*.fsi~
-*.fsproj.user
-*.fsproj.userosx
-*.fsproj.users
-*.fsproj.bak
-*.fsproj~
-*.fsi
-*.fsx
-*.fs
-*.fsproj
-*.fsproj.user
-*.userosx
-*.users
-*.bak
-*.~
-*~
+```
+*.tmp
+temp_filename.txt
 ```
