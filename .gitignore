@@ -1,11 +1,58 @@
 ```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-*.backup
-*.lock.hcl
+# Compiled files
+*.csproj.user
+*.useros
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.opt
+*.plg
+*.bak
+*.cache
+*.ilk
+*.log
+*.lib
+*.obj
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+packages/
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+build/
+dist/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
 ```
