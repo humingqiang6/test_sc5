@@ -1,4 +1,36 @@
 ```
 # Compiled and build artifacts
-*.ex
+*.zig.cache/
+zig-cache/
+zig-out/
+
+# Dependencies
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+*.coverage.*
+
+# Distribution and build
+dist/
+build/
+target/
+.DS_Store
+Thumbs.db
 ```
