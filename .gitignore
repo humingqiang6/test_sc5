@@ -1,30 +1,32 @@
-```
-# Node.js/JavaScript specific
+```ts
+# Compiled and build artifacts
+*.js
+*.tsbuildinfo
+dist/
+build/
+coverage/
+*.log
+*.tmp
+*.swp
+
+# Dependencies
 node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Environment
 .env
 .env.local
-*.log
-*.tmp
-.DS_Store
-Thumbs.db
+.env.*
 
-# Build outputs
-dist/
-build/
-coverage/
-*.js.map
-*.min.js
-
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Dependencies
-.jest/
-.nyc_output/
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
