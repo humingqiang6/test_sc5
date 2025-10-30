@@ -1,0 +1,28 @@
+# Makefile com dependências entre alvos
+
+# Alvo principal
+all: programa
+
+# O programa depende do arquivo objeto main.o
+programa: main.o utils.o
+	gcc -o programa main.o utils.o
+
+# O arquivo main.o depende do arquivo fonte main.c
+main.o: main.c
+	gcc -c main.c
+
+# O arquivo utils.o depende do arquivo fonte utils.c
+utils.o: utils.c
+	gcc -c utils.c
+
+# Alvo para limpar arquivos compilados
+clean:
+	rm -f *.o programa
+
+# Alvo para testar o programa (depende do programa estar compilado)
+test: programa
+	./programa
+
+# Alvo para instalar o programa (depende do programa estar compilado)
+install: programa
+	cp programa /usr/local/bin/
