@@ -1,11 +1,46 @@
 ```
-# Build artifacts and generated files
-*.html
+# Configuration and deployment files
+*.yaml
+*.yml
 
-# Temp files
+# Kubernetes/Deployment artifacts
+*.yaml
+*.yml
+!nginx-deployment.yaml
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 
-# Logs
-*.log
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+target/
+*.so
+*.dll
+*.exe
+*.out
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
