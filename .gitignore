@@ -1,63 +1,15 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# Zig installation directories
+zig/
+zig-*/
+zig-linux-*/
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Compressed archives
+*.tar.xz
+*.zip
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Generated files
+point_definition.zig
+vvJvLqLHFLMY4VSH.zig
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Distribution / packaging
-.Python
-env/
-venv/
-ENV/
-.venv/
-env.bak/
-venv.bak/
-*.egg-info/
-.eggs/
-.installed.cfg
-*.egg
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
 ```
