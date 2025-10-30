@@ -1,4 +1,77 @@
 ```
-*.sh.swp
-*.sh.swo
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Distribution / packaging
+.Python
+*.so
+*.pyc
+*.pyo
+*.pyd
+*.py~
+*.pyc
+__pycache__/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+.mypy_cache/
+.tox/
+.eggs/
+*.egg
+dist/
+build/
+*.egg-info/
+*.dist-info/
+pip-log.txt
+pip-delete-this-directory.txt
+.coverage*
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+*.git/
+.hg/
+*.hg/
+.svn/
+*.svn/
+.DS_Store
+Thumbs.db
 ```
