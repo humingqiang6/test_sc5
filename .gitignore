@@ -1,7 +1,4 @@
 ```
-# Temporary files
-*.tmp
-
-# Docker-related
-*.txt
+# Configuration files
+*.hcl
 ```
