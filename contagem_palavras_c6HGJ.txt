@@ -1,0 +1,17 @@
+cada: 1
+contar: 2
+contm: 1
+de: 1
+e: 1
+este: 2
+exemplo: 1
+nicas: 1
+no: 1
+palavra: 1
+palavras: 2
+para: 1
+repetidas: 1
+texto: 3
+um: 1
+vamos: 1
+vrias: 1
