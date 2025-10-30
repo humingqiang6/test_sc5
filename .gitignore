@@ -1,21 +1,20 @@
-```fsharp
-# F# specific ignores
-*.fsx~
-*.fs~
-*.fsi~
-*.fsproj.user
-*.fsproj.userosx
-*.fsproj.users
-*.fsproj.bak
-*.fsproj~
-*.fsi
-*.fsx
-*.fs
-*.fsproj
-*.fsproj.user
-*.userosx
-*.users
-*.bak
-*.~
-*~
+```
+# Temporary files
+*.tmp
+*.temp
+tmp.*
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
