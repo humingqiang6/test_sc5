@@ -1,7 +1,1 @@
-```
-# Environment
-.env.local
-
-# Docker
-docker-compose-*.yml
-```
+Nothing should be ignored based on the provided file changes. The added file `EstadoApp_837459.kt` is a source code file that should be tracked in version control.
