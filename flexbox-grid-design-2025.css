@@ -1,0 +1,44 @@
+/* Diseño de cuadrícula con Flexbox */
+
+/* Contenedor principal de la cuadrícula */
+.grid-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 16px;
+}
+
+/* Elementos individuales de la cuadrícula */
+.grid-item {
+  flex: 1 1 calc(33.333% - 16px); /* Tres columnas por defecto */
+  min-width: 250px; /* Ancho mínimo para mantener la legibilidad */
+  background-color: #f0f0f0;
+  border: 1px solid #ddd;
+  padding: 16px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+/* Ajuste para pantallas más pequeñas */
+@media (max-width: 768px) {
+  .grid-item {
+    flex: 1 1 calc(50% - 16px); /* Dos columnas en dispositivos medianos */
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-item {
+    flex: 1 1 100%; /* Una columna en dispositivos pequeños */
+  }
+}
+
+/* Estilos adicionales para mejorar la apariencia */
+.grid-item h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.grid-item p {
+  color: #666;
+  line-height: 1.5;
+}
