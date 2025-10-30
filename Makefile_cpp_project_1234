@@ -1,0 +1,57 @@
+# Makefile for C++ project
+# Randomly named Makefile for C++ project
+
+CXX = g++
+CXXFLAGS = -Wall -Wextra -std=c++17 -g
+SRCDIR = src
+OBJDIR = obj
+BINDIR = bin
+TESTDIR = test
+
+# Find all source files
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(OBJDIR)/%.o)
+TARGET = $(BINDIR)/program
+TEST_TARGET = $(BINDIR)/test_program
+
+.PHONY: all build test clean
+
+# Default target
+all: build
+
+# Build target
+build: $(TARGET)
+
+# Create directories
+$(OBJDIR):
+	mkdir -p $(OBJDIR)
+
+$(BINDIR):
+	mkdir -p $(BINDIR)
+
+# Compile source files
+$(OBJDIR)/%.o: $(SRCDIR)/%.cpp | $(OBJDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Link executable
+$(TARGET): $(OBJECTS) | $(BINDIR)
+	$(CXX) $(CXXFLAGS) $^ -o $(TARGET)
+
+# Test target
+test: $(TEST_TARGET)
+	@echo "Running tests..."
+	./$(TEST_TARGET)
+
+# Build test executable (assuming test files exist in test directory)
+$(TEST_TARGET): $(OBJECTS) $(wildcard $(TESTDIR)/*.cpp) | $(OBJDIR) $(BINDIR)
+	$(CXX) $(CXXFLAGS) $(OBJECTS) $(wildcard $(TESTDIR)/*.cpp) -o $(TEST_TARGET)
+
+# Clean target
+clean:
+	rm -rf $(OBJDIR) $(BINDIR)
+	@echo "Clean complete."
+
+# Install target (if needed)
+install: build
+	@echo "Installing application..."
+	# Add installation commands as needed
