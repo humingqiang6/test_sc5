@@ -1,3 +1,25 @@
-(red_div_styles_12345.css is a source file, not a build artifact or temporary file, so it should not be ignored)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-(empty — output nothing)
+# Dependencies
+julia-*/
+zig*/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
