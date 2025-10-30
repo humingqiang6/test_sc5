@@ -1,1 +1,3 @@
-Nothing should be ignored based on the provided file changes. The added files (`flask_app_abc123.py` and `flask_app_lmd988d9.py`) are Python source code files that should be tracked in version control.
+```
+*.txt
+```
