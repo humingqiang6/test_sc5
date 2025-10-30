@@ -1,8 +1,1 @@
-```
-# Temporary files
-*.tmp
-*.temp
-
-# Generated HTML files
-*.html
-```
+Nothing to output - the change list contains only a Vue component file (.vue) which is a source file and should not be ignored.
