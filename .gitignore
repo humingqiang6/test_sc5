@@ -1,35 +1,36 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Build artifacts
 *.o
 *.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
 *.out
+build/
+dist/
+target/
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+__pycache__/
+*.egg-info/
+.Python
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# Logs
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS
 .DS_Store
 Thumbs.db
 
@@ -37,6 +38,13 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
 
 # Compressed files
 *.zip
