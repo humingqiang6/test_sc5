@@ -1,4 +1,22 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.o
+*.obj
+*.out
+
+# Dependencies
+__pycache__/
+*.pyc
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
