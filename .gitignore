@@ -1,1 +1,11 @@
-Nothing to ignore - the added file 'form.html' is a source code file that should be tracked in version control.
+```
+# Prolog compiled files
+*.qlf
+*.pl.bak
+*.pl~
+
+# Backup and swap files
+*.bak
+*.swp
+*~
+```
