@@ -1,0 +1,6 @@
+---
+handlers:
+  - name: restart service
+    service:
+      name: "{{ service_name }}"
+      state: restarted
