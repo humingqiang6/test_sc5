@@ -1,3 +1,4 @@
-(restart_service.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
-
-(empty - no output)
+```yaml
+# Configuration and playbook files - no build artifacts or dependencies detected
+# Only source/config files present (.yml files)
+```
