@@ -1,24 +1,21 @@
 ```
-# Ruby specific
-*.rbx
-*.rbc
-**/Gemfile.lock
-.bundle/
-vendor/bundle/
-vendor/cache/
-vendor/gems/
-vendor/ruby/
-*.gem
-*.rake
-*.log
-coverage/
-.rspec
-.rbenv-version
-.ruby-version
-.ruby-gemset
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
+# F#/.NET build artifacts
+obj/
+bin/
+*.fsproj.nuget.dgspec.json
+*.fsproj.nuget.g.props
+*.fsproj.nuget.g.targets
+*.AssemblyAttributes.fs
+*.AssemblyInfo.fs
+*.AssemblyInfoInputs.cache
+*.assets.cache
+*.AssemblyReference.cache
+*.CoreCompileInputs.cache
+*.FileListAbsolute.txt
+project.assets.json
+project.nuget.cache
+
+# Dependencies
+packages/
+.nuget/
 ```
