@@ -1,1 +1,24 @@
-(empty)
+```
+# Ruby specific
+*.rbx
+*.rbc
+**/Gemfile.lock
+.bundle/
+vendor/bundle/
+vendor/cache/
+vendor/gems/
+vendor/ruby/
+*.gem
+*.rake
+*.log
+coverage/
+.rspec
+.rbenv-version
+.ruby-version
+.ruby-gemset
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+```
