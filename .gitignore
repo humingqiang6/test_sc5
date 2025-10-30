@@ -1,12 +1,1 @@
-```bash
-# Script files that might be temporary
-*.sh
-
-# Backup files
-*backup*
-
-# Environment files
-.env
-.env.local
-.env.*
-```
+Nothing to ignore - the change list contains only a source code file (.f90) without any build artifacts, dependencies, or temporary files.
