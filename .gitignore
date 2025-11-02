@@ -1,59 +1,39 @@
-```
-# Docker-related
-*.dockerignore
-.dockerenv
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
+```php
+# Environment and config files
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
 *.swp
 *.swo
 
-# OS
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
 .DS_Store
 Thumbs.db
 
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
+# Backup files
+*~
+*.bak
+*.backup
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# PHP specific
+*.php~
+.php_cs.cache
+.phpunit.result.cache
 
-# Compressed files
+# Compression files
 *.zip
 *.gz
 *.tar
