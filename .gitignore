@@ -1,19 +1,46 @@
 ```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
-
-# Dependencies
-julia-*/
-.JuliaLocalRegistry/
+# Configuration files
+*.yml
+*.yaml
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
-.julia/
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env/
+.venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
