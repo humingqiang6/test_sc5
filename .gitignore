@@ -1,5 +1,4 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+__pycache__/
+*.pyc
 ```
