@@ -1,5 +1,24 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# The added .graphql files appear to be source/schema files, not build artifacts
-# No additional ignores needed for this change list
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+.zig/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
