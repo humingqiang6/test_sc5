@@ -1,0 +1,43 @@
+# Makefile for C++ project
+# Randomly named Makefile
+
+# Compiler
+CXX = g++
+# Compiler flags
+CXXFLAGS = -Wall -Wextra -std=c++17 -g
+# Target name
+TARGET = main
+# Source files
+SOURCES = $(wildcard *.cpp)
+# Object files
+OBJECTS = $(SOURCES:.cpp=.o)
+
+# Default target
+all: build
+
+# Build target
+build: $(TARGET)
+	@echo "Building project..."
+	$(CXX) $(CXXFLAGS) -o $(TARGET) $(OBJECTS)
+
+$(TARGET): $(OBJECTS)
+	$(CXX) $(CXXFLAGS) -o $(TARGET) $(OBJECTS)
+
+# Compile source files to object files
+%.o: %.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target
+test:
+	@echo "Running tests..."
+	# Add your test commands here
+	./$(TARGET) || echo "Tests may have failed, please check output above"
+	@echo "Tests completed."
+
+# Clean target
+clean:
+	rm -f $(OBJECTS) $(TARGET)
+	@echo "Build artifacts cleaned."
+
+# Phony targets
+.PHONY: all build test clean
