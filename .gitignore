@@ -1,30 +1,28 @@
 ```
 # Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
 *.o
-*.obj
-*.mod
-*.smod
-*.pyc
-*.class
-*.exe
-*.dll
-*.so
 *.a
+*.dylib
+*.so
+*.dll
+*.exe
 *.out
+*.obj
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
+Pods/
+Carthage/
+.swift-version
+
+# Build directories
 build/
-target/
-.gradle/
-julia-*/
-zig*/
+DerivedData/
+*.build/
+*.app/
 
 # Logs and temp files
 *.log
@@ -35,11 +33,13 @@ zig*/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
