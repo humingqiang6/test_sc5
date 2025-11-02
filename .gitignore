@@ -1,7 +1,36 @@
 ```
-# Generated from file changes
-# Thrift generated files
-*.thrift.g.py
-*.thrift.py
-gen-*
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+pip-tools/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Test and coverage
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# Distribution artifacts
+dist/
+build/
+*.egg-info/
 ```
