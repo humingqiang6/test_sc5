@@ -1,4 +1,5 @@
 ```
-# Compiled and build artifacts
-*.pp
+# CI/CD
+.gitlab-ci.yml
+gitlab_ci_random_*.yml
 ```
