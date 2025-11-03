@@ -1,46 +1,46 @@
 ```
 # Build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
+*.out
 *.exe
 *.dll
 *.so
 *.a
-*.out
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-.env
-.env.local
-.env.*
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 *.tmp
 
-# Logs
-*.log
-
 # System files
 .DS_Store
 Thumbs.db
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
 
 # Coverage
-.coverage
 coverage/
 htmlcov/
+.coverage
 
-# Distribution / packaging
-dist/
-build/
-*.tar.gz
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -59,14 +59,8 @@ build/
 *.Z
 *.lz
 *.lzo
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-target/
-.gradle/
-
-# Docker (if Docker-related files exist)
-*.dockerfile
-docker-compose*.yml
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
