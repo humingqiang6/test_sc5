@@ -1,23 +1,20 @@
 ```
-# System files
-Thumbs.db
-.DS_Store
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
 
-# Logs
+# Dependencies
+.julia/
+*.jl.cov
+*.jl.mem
+
+# Logs and temp files
 *.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
 *.tmp
+*.swp
 
-# PowerShell session files
-*.ps1xml
+# Editors
+.julia/config/
 ```
