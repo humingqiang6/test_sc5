@@ -1,17 +1,1 @@
-```
-# Temporary and backup files
-*.tmp
-*.swp
-*.swo
-
-# Shell script backups (if any)
-*.sh~
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-```
+Nothing should be ignored based on the provided file changes. The added file `get_system_info.ps1` is a PowerShell script file which is source code and should be tracked in version control.
