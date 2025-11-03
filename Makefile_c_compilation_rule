@@ -1,0 +1,14 @@
+# Makefile for C program compilation
+CC = gcc
+CFLAGS = -Wall -g
+
+# Example target - change 'program' to your actual program name
+program: program.c
+	$(CC) $(CFLAGS) -o program program.c
+
+# Clean compiled files
+clean:
+	rm -f program
+
+# Phony targets
+.PHONY: clean
