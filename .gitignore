@@ -1,7 +1,9 @@
 ```
-# Environment
+# Environment files
+.env
 .env.local
+*.env.*
 
-# Docker
-docker-compose-*.yml
+# Configuration files that might contain sensitive data
+*.ini
 ```
