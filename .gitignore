@@ -1,7 +1,5 @@
 ```
-# Generated from file changes
-# Thrift generated files
-*.thrift.g.py
-*.thrift.py
-gen-*
+# Zig compiler distribution
+zig-*/
 ```
+zig.tar.xz
