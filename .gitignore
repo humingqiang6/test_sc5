@@ -1,11 +1,1 @@
-```
-# Prolog compiled files
-*.qlf
-*.pl.bak
-*.pl~
-
-# Backup and swap files
-*.bak
-*.swp
-*~
-```
+Nothing to output - the change list contains only a source code file (.swift) which should not be ignored.
