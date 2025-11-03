@@ -1,35 +1,47 @@
 ```
-# Compiled and build artifacts
-*.js.map
-*.min.js
-dist/
-build/
-*.o
-*.obj
-*.pyc
-__pycache__/
+# Database files
+*.sql
 
-# Dependencies
-node_modules/
-.venv/
-venv/
+# Environment
 .env
 .env.local
 .env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# System files
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 
 # Coverage
 coverage/
