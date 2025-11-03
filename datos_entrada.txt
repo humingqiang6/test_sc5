@@ -1,0 +1,4 @@
+Este es un archivo de ejemplo.
+Contiene varias líneas de datos.
+Esta es la tercera línea.
+Y esta es la cuarta línea.
