@@ -1,1 +1,44 @@
-Nothing needs to be added to the .gitignore for these changes. The added files (get_processes.ps1 and get_processes_bash.sh) are PowerShell and bash script files respectively, which are source code files that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Editors
+.vscode/
+.idea/
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
+```
