@@ -1,3 +1,1 @@
-```
-*.txt
-```
+Nothing should be ignored based on the provided file changes, as they are both Ruby source files (.rb) which are source code files that should be tracked in version control.
