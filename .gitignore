@@ -1,1 +1,32 @@
-(empty)
+```
+# Compiled files
+*.pyc
+*.pp
+
+# Cache and temporary files
+__pycache__/
+*.tmp
+*.swp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+```
