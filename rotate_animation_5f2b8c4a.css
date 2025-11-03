@@ -1,0 +1,36 @@
+/* CSS Animation for Rotation */
+
+/* Define the rotation animation */
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Class to apply the rotation animation */
+.rotate-element {
+  animation: rotate 2s linear infinite;
+}
+
+/* Example usage: a spinning circle */
+.spinning-circle {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  border-radius: 50%;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+}
+
+/* Faster rotation animation */
+.rotate-fast {
+  animation: rotate 0.5s linear infinite;
+}
+
+/* Slower rotation animation */
+.rotate-slow {
+  animation: rotate 4s linear infinite;
+}
