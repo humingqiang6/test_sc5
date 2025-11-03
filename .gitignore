@@ -1,7 +1,5 @@
 ```
-# Compressed files
-*.tar.xz
-
-# Dependency directories
-zig-*/
+# CI/CD
+.gitlab-ci.yml
+gitlab-ci-config-*.yml
 ```
