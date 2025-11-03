@@ -1,4 +1,30 @@
 ```
-# CI/CD
-.github/workflows/
+# Generated/compiled files
+*.dart.js
+*.dart.js.map
+*.part.js
+*.part.js.map
+*.dill
+*.snapshot
+
+# Build outputs
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
 ```
