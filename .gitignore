@@ -1,59 +1,55 @@
 ```
+# Database files
+*.sql
+
 # Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-# Configuration files that might contain sensitive data
-*.ini
-
-# Logs and temporary files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
 # Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Dependencies and build artifacts
+# Dependencies
 node_modules/
+venv/
+.venv/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.class
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-*.out
+*.egg-info/
 dist/
 build/
 target/
-.venv/
-venv/
-.env
-.env.local
-*.env.*
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+*.coverage
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
-.gradle/
-.cargo/
-.npm/
-.yarn/
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 
 # Compressed files
 *.zip
