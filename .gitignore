@@ -1,39 +1,48 @@
 ```
-# Compiled and build artifacts
+# Docker-related
+Dockerfile*
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Compiled and binary files
+*.pyc
+*.class
+*.o
 *.exe
 *.dll
 *.so
 *.a
 *.obj
 *.out
-bin/
-obj/
-# Dependencies
-node_modules/
-venv/
-.venv/
-packages/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Environment
-.env
-.env.local
-*.env.*
+
 # Editors
 .vscode/
 .idea/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-# Build outputs
-dist/
-build/
-target/
-out/
-# OS generated files
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# System files
 .DS_Store
 Thumbs.db
 ```
