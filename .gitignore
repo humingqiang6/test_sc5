@@ -1,1 +1,48 @@
-(empty)
+```
+# R build artifacts
+Rplots.pdf
+
+# Compiled files
+*.o
+*.obj
+*.class
+*.pyc
+__pycache__/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
+.gradle/
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+```
