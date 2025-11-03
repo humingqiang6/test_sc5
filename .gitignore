@@ -1,1 +1,29 @@
-Nothing should be ignored based on the provided file changes. The only added file is `StringExtension.swift`, which is a source code file and should not be ignored.
+```
+# Build artifacts
+zig-out/
+zig-cache/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+zig-*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
