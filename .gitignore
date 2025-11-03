@@ -1,9 +1,58 @@
 ```
-# Configuration files
-*.ini
+# HTML files that appear to be generated
+*.html
+
+# Common temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
 
 # Environment files
 .env
 .env.local
 *.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependency directories
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+*.exe
+*.out
+
+# Build artifacts
+dist/
+build/
+target/
+*.class
+*.o
+*.obj
+*.a
+*.lib
+*.dylib
+*.jar
+*.war
+*.zip
+*.tar
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
