@@ -1,12 +1,28 @@
 ```
-# Zig compiler distribution
-zig-linux-x86_64-0.13.0/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
-# Compressed archives
-*.tar.xz
+# Assembly-specific
+*.asm.o
+*.s.o
 
-# Zig build artifacts (if any)
-zig-cache/
-zig-out/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
