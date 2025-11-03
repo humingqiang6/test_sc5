@@ -1,1 +1,5 @@
-Nothing to output - the added files are source code files (.f90) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# R plots and generated files
+*.pdf
+*.png
+```
