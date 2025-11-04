@@ -1,1 +1,35 @@
-Nothing to ignore - the change list contains only a source code file (.rb) without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Go-specific
+*.a
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+cover.out
+```
