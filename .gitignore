@@ -1,46 +1,72 @@
-```
-# Backup and temporary files
-*backup*
-*.tmp
-*.swp
+```ts
+// Compiled TypeScript files
+*.js
+*.js.map
+*.d.ts
 
-# Log files
-*.log
+// Build output
+dist/
+build/
+out/
+lib/
 
-# Environment files
+// Dependencies
+node_modules/
+
+// Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
+// Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+// Logs
+*.log
+
+// OS
 .DS_Store
 Thumbs.db
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+// Coverage
+coverage/
+htmlcov/
+.coverage
+
+// Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+
+// Java (if applicable)
+target/
+*.class
+*.jar
+.gradle/
+build/
+
+// Go (if applicable)
+*.exe
+*.dll
+*.so
+*.a
+
+// Rust (if applicable)
+target/
+*.so
+*.dylib
+*.dll
+
+// Temporary files
+*.tmp
+*.temp
+*.log
 ```
