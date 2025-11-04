@@ -1,5 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-```
+Nothing should be ignored based on the provided file changes. The only added file is `mergeLists.hs` which is a Haskell source file and should not be ignored.
