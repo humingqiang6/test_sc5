@@ -1,6 +1,6 @@
 ```
 # Compiled and build artifacts
-*.css
+*.pp
 
 # Logs and temp files
 *.log
@@ -15,4 +15,536 @@
 # Editors
 .vscode/
 .idea/
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.class
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+*.a
+*.lib
+
+# Build directories
+build/
+dist/
+target/
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Test and cache directories
+.mypy_cache/
+.pytest_cache/
+.nyc_output/
+coverage/
+junit/
+
+# System files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.Spotlight-V100
+.Trashes
+*.DS_Store
+._*
+
+# Temporary files
+*~
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# IDE specific
+.vs/
+.vim/
+.emacs
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+
+# Environment files
+.env*
+!.env.example
+
+# Package manager caches
+.npm/
+.yarn/
+.pip/
+.pipenv/
+.tox/
+.coverage*
+.nyc_output/
+istanbul/
+*.lcov
+
+# Python specific
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node.js specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+cache/
+.parcel-cache
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+*.tar
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.zip
+target/
+!.gitignore
+logs/
+*.log
+tmp/
+temp/
+.DS_Store
+!src/main/resources/static/**
+
+# C/C++ specific
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+*.obj
+*.ilk
+*.pdb
+*.lib
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.filters
+*.VC.db
+*.VC.VC.opendb
+
+# Go specific
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+*.out
+coverage.out
+go.sum
+!go.mod
+
+# Ruby specific
+*.gem
+*.rbc
+coverage/
+InstalledFiles
+pkg/
+spec/reports/
+test/tmp/
+test/version_tmp/
+tmp/
+*.rbc
+minitest*
+
+# Rust specific
+target/
+*.rs.bk
+**/*.dll
+**/*.exe
+**/*.so
+
+# PHP specific
+*.phar
+.php_cs.cache
+.phpunit.result.cache
+vendor/
+composer.lock
+
+# .NET specific
+bin/
+obj/
+out/
+*.sln
+*.csproj.user
+*.userprefs
+*.userosscache
+*.VC.VC.opendb
+
+# Android specific
+*.apk
+*.ap_
+build/
+.gradle/
+local.properties
+.gradle/
+captures/
+.externalNativeBuild
+.cxx
+
+# iOS specific
+*.ipa
+*.app
+*.dSYM
+build/
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+project.xcworkspace/
+xcuserdata/
+*.mobileprovision
+*.entitlements
+*.plist
+
+# Julia specific
+.julia/
+*.ji
+*.jl.cov
+*.jl.mem
+
+# R specific
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata/
+packrat/lib-R/
+packrat/src/
+
+# Scala specific
+*.class
+*.log
+.libs/
+lib_managed/
+project/boot/
+target/
+test-reports/
+
+# Swift specific
+*.xcodeproj/
+*.xcworkspace/
+*.swiftmodule
+*.swiftdoc
+*.xcuserdatad
+DerivedData/
+*.ipa
+*.dSYM
+
+# TypeScript specific
+*.tsbuildinfo
+*.js
+*.js.map
+*.d.ts
+*.d.ts.map
+
+# Web specific
+*.css.map
+*.js.map
+*.min.js
+*.min.css
+public/css/
+public/js/
+public/dist/
+public/build/
+
+# Configuration files
+config/
+*.config
+*.cfg
+*.conf
+*.ini
+*.properties
+*.yml
+*.yaml
+*.json
+*.toml
+*.xml
+!*.example
+!*.sample
+!*.template
+!*.dist
+
+# Documentation
+*.md
+*.rst
+*.txt
+*.html
+*.htm
+
+# Images (do not ignore)
+# *.png
+# *.jpg
+# *.jpeg
+# *.gif
+# *.bmp
+# *.svg
+# *.ico
+# *.tiff
+# *.webp
+# *.avif
+# *.heic
+# *.heif
+
+# Videos (do not ignore)
+# *.mp4
+# *.avi
+# *.mov
+# *.wmv
+# *.flv
+# *.webm
+# *.mkv
+# *.m4v
+# *.mpg
+# *.mpeg
+# *.3gp
+# *.3g2
+# *.m2v
+# *.m4v
+# *.vob
+# *.ogv
+# *.ogg
+
+# Audio (do not ignore)
+# *.mp3
+# *.wav
+# *.flac
+# *.aac
+# *.m4a
+# *.wma
+# *.ogg
+# *.opus
+# *.aiff
+# *.aif
+# *.au
+# *.mid
+# *.midi
+
+# Fonts (do not ignore)
+# *.ttf
+# *.otf
+# *.woff
+# *.woff2
+# *.eot
+# *.pfa
+# *.pfb
+# *.sfd
+
+# Data files (do not ignore)
+# *.csv
+# *.json
+# *.xml
+# *.yaml
+# *.yml
+# *.toml
+# *.ini
+# *.cfg
+# *.conf
+# *.properties
+# *.txt
+# *.log
+# *.sql
+# *.db
+# *.sqlite
+# *.sqlite3
+
+# Source code (do not ignore)
+# *.py
+# *.js
+# *.ts
+# *.jsx
+# *.tsx
+# *.java
+# *.cpp
+# *.c
+# *.h
+# *.hpp
+# *.cc
+# *.cxx
+# *.go
+# *.rs
+# *.php
+# *.rb
+# *.pl
+# *.pm
+# *.sh
+# *.bash
+# *.zsh
+# *.fish
+# *.ps1
+# *.bat
+# *.cmd
+# *.sql
+# *.r
+# *.jl
+# *.lua
+# *.dart
+# *.kt
+# *.kts
+# *.scala
+# *.sc
+# *.groovy
+# *.gradle
+# *.swift
+# *.m
+# *.mm
+# *.cs
+# *.fs
+# *.fsi
+# *.fsx
+# *.fsscript
+# *.erl
+# *.hrl
+# *.ex
+# *.exs
+# *.elixir
+# *.leex
+# *.heex
+# *.eex
+# *.haml
+# *.slim
+# *.erb
+# *.rhtml
+# *.mustache
+# *.handlebars
+# *.hbs
+# *.twig
+# *.blade.php
+# *.jinja
+# *.jinja2
+# *.njk
+# *.nunjucks
+# *.liquid
+# *.ejs
+# *.pug
+# *.jade
+# *.coffee
+# *.litcoffee
+# *.iced
+# *.ls
+# *.feature
+# *.robot
+# *.cu
+# *.cuh
+# *.cl
+# *.opencl
+# *.glsl
+# *.vert
+# *.frag
+# *.geom
+# *.comp
+# *.tesc
+# *.tese
+# *.mesh
+# *.task
+# *.rgen
+# *.rint
+# *.rahit
+# *.rchit
+# *.rmiss
+# *.rcall
+# *.dll
+# *.so
+# *.dylib
+# *.a
+# *.lib
+# *.obj
+# *.o
+# *.class
+# *.jar
+# *.war
+# *.ear
+# *.zip
+# *.tar
+# *.gz
+# *.bz2
+# *.xz
+# *.7z
+# *.rar
+# *.zst
+# *.lz4
+# *.lzh
+# *.cab
+# *.arj
+# *.rpm
+# *.deb
+# *.Z
+# *.lz
+# *.lzo
+# *.tar.gz
+# *.tar.bz2
+# *.tar.xz
+# *.tar.zst
+
+# Puppet specific
+*.pp
+
 ```
