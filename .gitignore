@@ -1,1 +1,28 @@
-Nothing to output - the added file 'postgres_connect_7f3b9a2d.py' is a Python source code file and should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Assembly-related
+*.asm.o
+*.s.o
+*.lst
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
