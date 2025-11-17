@@ -1,7 +1,1 @@
-```
-# Environment
-.env.local
-
-# Docker
-docker-compose-*.yml
-```
+Nothing needs to be added to .gitignore for this change list. The only file added is `hello_5284.asm` which is a source code file and should not be ignored.
