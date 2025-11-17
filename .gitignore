@@ -1,4 +1,32 @@
 ```
-# Configuration files
-*.ini
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.rds
+*.RData
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Data and cache
+.Rhistory
+.Rapp.history
 ```
