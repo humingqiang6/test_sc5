@@ -1,11 +1,1 @@
-```
-# Temporary files
-*.tmp
-temp_*.txt
-
-# Database files
-*.sql
-
-# Logs
-*.log
-```
+Nothing needs to be added to .gitignore since only a PHP source file (process_form.php) was added, which is a source code file that should not be ignored.
