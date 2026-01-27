@@ -1,1 +1,4 @@
-Nothing should be ignored in this case, as the only added file is a Dart source code file (.dart) which is a source file and should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding to .gitignore.
+```
+# Assembly/build artifacts
+*.asm
+```
