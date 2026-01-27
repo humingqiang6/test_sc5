@@ -1,4 +1,1 @@
-```
-node_modules/
-package-lock.json
-```
+Nothing to output - the change list contains only a source file (.js) and no build artifacts, dependencies, or temp files that need to be ignored.
