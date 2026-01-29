@@ -1,4 +1,60 @@
-```
-# Configuration files
-*.toml
-```
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.lock.hcl
+*.tfvars
+*.auto.tfvars
+.terraform.lock.hcl
+
+# General
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Build outputs
+build/
+dist/
+target/
+out/
+_output/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+tox.ini
+.nox/
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+apidoc/
+doc/api/
