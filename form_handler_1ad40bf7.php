@@ -61,9 +61,17 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         echo "<p><strong>Email:</strong> " . $email . "</p>";
         echo "<p><strong>Message:</strong> " . $message . "</p>";
         
-        // Example: Save to a file
+        // Example: Save to a file with random name
         $data = "Name: $name\nEmail: $email\nMessage: $message\nDate: " . date('Y-m-d H:i:s') . "\n\n";
-        file_put_contents("form_submissions.txt", $data, FILE_APPEND | LOCK_EX);
+        
+        // Generate random filename
+        $random_name = bin2hex(random_bytes(16)) . '.txt';
+        $filepath = $random_name;
+        
+        // Save data to file with random name
+        file_put_contents($filepath, $data);
+        
+        echo "<p><strong>File saved as:</strong> " . htmlspecialchars($filepath) . "</p>";
         
         exit; // Stop execution after processing
     }
