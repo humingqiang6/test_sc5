@@ -1,1 +1,41 @@
-Nothing needs to be added to the .gitignore file based on the provided changes. The added files are source code files (.cpp and .h) which should not be ignored.
+# Elixir/Erlang specific ignores
+*.beam
+*.ez
+ebin/
+_build/
+cover/
+erl_crash.dump
+*.plt
+*.seed
+
+# Dependencies
+deps/
+mix.lock
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage
+cover/
+
+# Build outputs
+dist/
+build/
+target/
