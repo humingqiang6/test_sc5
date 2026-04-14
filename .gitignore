@@ -1,5 +1,4 @@
 ```
-# R plots and generated files
-*.pdf
-*.png
+# Compiled and build artifacts
+*.pp
 ```
